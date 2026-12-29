@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sweet Swap</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game">
+    <h1>Sweet Swap</h1>
+
+  
+    <div id="scoreboard">
+      <div>Level <b id="level">1</b></div>
+      <div>Score <b id="score">0</b></div>
+      <div>Goal <b id="goal">2000</b></div>
+      <div>Moves <b id="moves">25</b></div>
+      <div>Best <b id="best">0</b></div>
+    </div>
+
+    
+    <div id="area">
+      <div id="board"></div>
+
+      <div id="popup">
+        <h2 id="popupTitle">Ready to play?</h2>
+        <p id="popupText">Match 3 or more candies.</p>
+        <button id="startButton">Start game</button>
+      </div>
+    </div>
+
+    <p id="message"></p>
+
+    <button id="musicButton">Music: on</button>
+    <button id="soundButton">Sounds: on</button>
+    <button id="restartButton">Restart</button>
+  </div>
+
+  <script src="candy.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+
+body {
+  margin: 0;
+  background-color: #2a0c2b;
+  background-image: url(images/background.png);
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+  font-family: Nunito, Arial;
+  text-align: center;
+  user-select: none;
+}
+
+#game {
+  width: 90%;
+  max-width: 420px;
+  margin: 8px auto;
+  padding: 12px;
+  background-color: #2a0c2b;
+  border-radius: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-family: Chewy, Arial;
+}
+
+
+#scoreboard {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+#scoreboard b {
+  display: block;
+  font-size: 22px;
+}
+
+
+#area {
+  position: relative;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  background-color: #571a52;
+  border-radius: 12px;
+  overflow: hidden;
+  touch-action: none;
+}
+
+
+.cell {
+  aspect-ratio: 1;
+  min-width: 0;
+}
+
+.cell img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.selected {
+  background-color: #ffffff80;
+}
+
+
+.row img {
+  border-top: 4px solid white;
+  border-bottom: 4px solid white;
+  box-sizing: border-box;
+}
+
+.col img {
+  border-left: 4px solid white;
+  border-right: 4px solid white;
+  box-sizing: border-box;
+}
+
+
+.bomb div {
+  width: 80%;
+  height: 80%;
+  margin: 10%;
+  border-radius: 50%;
+  background-image: linear-gradient(red, orange, yellow, green, blue, purple);
+}
+
+
+.pop img, .pop div {
+  animation: pop 0.25s forwards;
+}
+
+@keyframes pop {
+  to { transform: scale(0); }
+}
+
+.fall {
+  animation: fall 0.25s;
+}
+
+@keyframes fall {
+  from { transform: translateY(-100%); }
+}
+
+
+button {
+  margin: 4px;
+  padding: 10px 16px;
+  background-color: deeppink;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+#popup {
+  position: absolute;
+  top: 25%;
+  left: 10%;
+  width: 80%;
+  padding: 10px 0;
+  background-color: #43153f;
+  border-radius: 20px;
+}
+
+#message {
+  height: 24px;
+  margin: 8px;
+  font-size: 20px;
+}
